@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Feedback</title>
+
+    <!-- CSS for table border -->
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 8px;
+        }
+    </style>
+</head>
+<!--
+Errors and correction:
+1. Line 12-13: The navigation menu is missing a link to the Student Comments section.
+2. Line 15: The main content is not wrapped inside a <main> element.
+3. Line 27: The table row uses colspan="3" for "Tables and Forms" instead of providing separate Week, Topic, and Rating values for Week 2.
+4. Line 38: The table is missing rows for Week 4 and Week 5.
+5. Line 38: The table is missing the rowspan="2" attribute for the shared "Mini Project" topic.
+6. Line 38: The table is missing a final "Average Rating" row with colspan="2".
+7. Line 40: The Name input does not have the required attribute if the field must be completed.
+8. Line 43: The "Overall rating" label is not associated with a specific form control. A fieldset and legend can be used to group the rating options.
+9. Line 44-47: The rating section has only two radio button options, Good and Poor. The Average option is missing.
+10. Line 49-50: The form has only one checkbox. At least three checkboxes are required for topics that students want more practice on.
+11. The form is missing a dropdown list for Section/Group with at least three options.
+12. The page is missing a "Student Comments" section containing two article elements, each with a student name and comment.
+13. The HTML code is missing comments explaining the new sections added to the page.
+-->
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CSF3133 Course Feedback</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#results">Results</a> |
+        <a href="#form">Feedback Form</a> |
+        <a href="#comments">Student Comments</a>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+
+        <!-- Section 1: Course summary table -->
+        <section id="results">
+            <h2>Course Summary</h2>
+
+            <table>
+                <tr>
+                    <th>Week</th>
+                    <th>Topic</th>
+                    <th>Rating</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Introduction to HTML</td>
+                    <td>4.5/5</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Tables and Forms</td>
+                    <td>4.0/5</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Semantic HTML</td>
+                    <td>4.0/5</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td rowspan="2">Mini Project</td>
+                    <td>4.5/5</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>4.5/5</td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">Average Rating</td>
+                    <td>4.3/5</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Section 2: Student feedback form -->
+        <section id="form">
+            <h2>Give Your Feedback</h2>
+
+            <form action="submit_feedback.html" method="post">
+
+                <!-- Name input -->
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <!-- Rating options -->
+                <fieldset>
+                    <legend>Overall Rating:</legend>
+
+                    <input type="radio" id="good"
+                           name="rating" value="Good">
+                    <label for="good">Good</label>
+
+                    <input type="radio" id="average"
+                           name="rating" value="Average">
+                    <label for="average">Average</label>
+
+                    <input type="radio" id="poor"
+                           name="rating" value="Poor">
+                    <label for="poor">Poor</label>
+                </fieldset>
+
+                <br>
+
+                <!-- Topics for more practice -->
+                <p>Topics I want more practice on:</p>
+
+                <input type="checkbox" id="html" name="practice" value="HTML">
+                <label for="html">HTML</label>
+                <br>
+
+                <input type="checkbox" id="tables" name="practice" value="Tables and Forms">
+                <label for="tables">Tables and Forms</label>
+                <br>
+
+                <input type="checkbox" id="css" name="practice" value="CSS">
+                <label for="css">CSS</label>
+                <br><br>
+
+                <!-- Section/Group dropdown -->
+                <label for="group">Section/Group:</label>
+
+                <select id="group" name="group" required>
+                    <option value="">-- Select Group --</option>
+                    <option value="Group 1">Group 1</option>
+                    <option value="Group 2">Group 2</option>
+                    <option value="Group 3">Group 3</option>
+                </select>
+
+                <br><br>
+
+                <!-- Submit button -->
+                <input type="submit" value="Submit Feedback">
+
+            </form>
+        </section>
+
+        <!-- Section 3: Student Comments -->
+        <section id="comments">
+            <h2>Student Comments</h2>
+
+            <article>
+                <h3>Student: Ali</h3>
+                <p>
+                    I enjoyed learning HTML because I can create
+                    my own website using different elements.
+                </p>
+            </article>
+
+            <article>
+                <h3>Student: Siti</h3>
+                <p>
+                    The mini project helped me understand how
+                    to organise a webpage and use tables and forms.
+                </p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright &copy; 2026 CSF3133</p>
+    </footer>
+
+</body>
+</html>
