@@ -1,0 +1,128 @@
+/* General page layout and typography */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header banner styling */
+header {
+  background-color: #164970;
+  color: white;
+  padding: 20px 30px;
+}
+
+header h1 {
+  margin: 0 0 5px 0;
+}
+
+header p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Main container and card sections */
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+/* Input field styling */
+input[type="text"] {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 220px;
+  margin-right: 8px;
+}
+
+/* Button styling with hover effect */
+button {
+  padding: 9px 16px;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-right: 5px;
+}
+
+button:hover {
+  background-color: #1f6391;
+}
+
+/* Arena layout for Player vs Computer images */
+.arena {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.arena img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 2px solid #e0e0e0;
+  padding: 10px;
+  background-color: #fafafa;
+}
+
+.vs {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #777;
+}
+
+/* Result announcement and scoreboard */
+#result {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+.scoreboard span {
+  margin-right: 20px;
+  font-size: 1.05rem;
+}
+
+/* History table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #164970;
+  color: white;
+}
+
+/* Footer styling */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #666;
+  font-size: 0.9rem;
+}

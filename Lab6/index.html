@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Header introducing the quiz -->
+        <header>
+            <h1>Web Development Quiz</h1>
+            <p>Test your knowledge of HTML, CSS, and JavaScript. You have 15 seconds per question!</p>
+        </header>
+
+        <!-- Section for questions, options, and timer -->
+        <main id="quiz-section">
+            <div class="status-bar">
+                <span id="question-counter">Question 1 of 5</span>
+                <span id="timer-display">Time Left: <strong id="time-left">15</strong>s</span>
+            </div>
+
+            <h2 id="question-text">Question will appear here</h2>
+            
+            <div id="options-container" class="options-grid">
+                <!-- Answer buttons will be dynamically generated here -->
+            </div>
+
+            <!-- Section to show real-time feedback -->
+            <div id="feedback-section" class="feedback hidden"></div>
+
+            <!-- Navigation / Submit controls -->
+            <div class="controls">
+                <button id="submit-btn" class="btn primary-btn" disabled>Submit Answer</button>
+                <button id="next-btn" class="btn secondary-btn hidden">Next Question</button>
+            </div>
+        </main>
+
+        <!-- Footer to display the user's score -->
+        <footer id="score-footer">
+            <p id="live-score">Current Score: 0</p>
+            <div id="final-result" class="hidden">
+                <h3>Quiz Completed!</h3>
+                <p id="final-score-text"></p>
+                <button id="restart-btn" class="btn primary-btn">Restart Quiz</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
